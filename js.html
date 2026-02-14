@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Interactive Demo</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #1d2671, #c33764);
+        font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    .card {
+        background: #ffffff;
+        width: 360px;
+        padding: 30px;
+        border-radius: 16px;
+        text-align: center;
+        box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    }
+
+    h1 {
+        margin-bottom: 10px;
+        color: #1d2671;
+        font-size: 22px;
+        letter-spacing: 1px;
+    }
+
+    .subtitle {
+        color: #666;
+        font-size: 14px;
+        margin-bottom: 20px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 25px;
+        font-size: 15px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .time-btn {
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: white;
+    }
+
+    .on-btn {
+        background: linear-gradient(135deg, #11998e, #38ef7d);
+        color: white;
+    }
+
+    .off-btn {
+        background: linear-gradient(135deg, #d2b8be, #ff4b2b);
+        color: white;
+    }
+
+    button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+    }
+
+    #datetime {
+        margin: 15px 0;
+        font-size: 14px;
+        color: #333;
+        font-weight: 500;
+    }
+
+    img {
+        width: 90px;
+        margin: 15px 0;
+        transition: transform 0.3s ease;
+    }
+
+    .on {
+        transform: scale(1.1);
+    }
+
+    footer {
+        margin-top: 15px;
+        font-size: 12px;
+        color: #999;
+    }
+</style>
+
+</head>
+
+<body>
+    
+
+<div class="card">
+    <h1>JavaScript Demo</h1>
+    <div class="subtitle">Interactive UI Example</div>
+
+    <button class="time-btn"
+        onclick="document.getElementById('datetime').innerHTML = new Date().toString()">
+        Show Date & Time
+    </button>
+
+    <div id="datetime"></div>
+
+    <img id="myimage"
+         src="https://www.w3schools.com/js/pic_bulboff.gif"
+         alt="Bulb">
+
+    <button class="on-btn"
+        onclick="document.getElementById('myimage').src='https://www.w3schools.com/js/pic_bulbon.gif';
+                 document.getElementById('myimage').classList.add('on')">
+        Turn ON Light
+    </button>
+
+    <button class="off-btn"
+        onclick="document.getElementById('myimage').src='https://www.w3schools.com/js/pic_bulboff.gif';
+                 document.getElementById('myimage').classList.remove('on')">
+        Turn OFF Light
+    </button>
+
+    <footer>Designed with HTML, CSS & JavaScript</footer>
+</div>
+
+</body>
+</html>

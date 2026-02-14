@@ -1,0 +1,39 @@
+<html>
+    <body>
+        <center>
+        
+    <form style="border: 1px solid black; padding: 20px; width: 350px; background-color: mistyrose;">
+    <h1 style="font-weight: bold; text-align: center;"> <b>Registration Form</b></h1>
+    <label for="name">name:</label><br>
+    <input required type="text" id="name" name="name" placeholder="Enter your name"><br>
+    <label for="email">email:</label><br>
+    <input required type="email" id="email" name="email" placeholder="Enter your email"><br><br>
+    <label for="contact">contact:</label><br>
+    <input required type="tel" id="contact" name="contact" placeholder="Enter your contact number"><br><br>
+    <label for="gender">gender:</label><br>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">male</label><br>
+    <input type="radio" id="female" name="gender" value="female">
+    <label for="female">female</label><br>
+    <label for="skills">choose one for learn:</label><br>
+    <select name="skills" id="skills">
+        <option value="HTML">HTML</option>
+        <option value="CSS">CSS</option>
+        <option value="JS">JS</option>
+        <br>
+        </select>
+    <label for="terms"> i agree to the terms and conditions:</label><br><br>
+    <input required type="checkbox" id="terms" name="terms">
+    <label for="terms">i agree</label><br><br>
+    <input type="checkbox" id="terms2" name="terms2">
+    <label for="terms2"> i am not agree</label><br><br>
+    <label for="date of birth">date of birth:</label><br>
+    <input type="date" id="date" day="day" value="year"><br>
+    <label for="address">address:</label><br>
+    <textarea name="address" id="address" cols="50" rows="5" placeholder="Enter your address"></textarea><br>
+    <input type="submit" onclick="alert('form submitted')" value="submit" style="background-color: aquamarine;">
+    </center>
+</html>
+    </body>
+</form>
+<a href="index.html">previous page</a>
